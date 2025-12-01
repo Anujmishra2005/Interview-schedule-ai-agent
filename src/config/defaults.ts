@@ -1,0 +1,5 @@
+export const DEFAULTS = {
+  VITE_VAPI_API_KEY: 'b58f86c1-6c54-442b-a142-ce5cdc0f6c19',
+  VITE_VAPI_ASSISTANT_ID: '9daaafef-fbbf-4570-b5be-b53ed1be7344',
+  VITE_VAPI_PRIVATE_API_KEY: '70222770-8f98-4f30-a171-4c05c4cfdae0'
+}

@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+ 
+@layer base {
+  :root {
+    --background: 240 20% 99%;
+    --foreground: 240 10% 15%;
+
+    --muted: 240 15% 95%;
+    --muted-foreground: 240 5% 45%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 15%;
+ 
+    --border: 240 10% 90%;
+    --input: 240 10% 90%;
+ 
+    --primary: 262 83% 58%;
+    --primary-foreground: 0 0% 100%;
+ 
+    --secondary: 217 91% 60%;
+    --secondary-foreground: 0 0% 100%;
+ 
+    --accent: 340 82% 62%;
+    --accent-foreground: 0 0% 100%;
+ 
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --ring: 262 83% 58%;
+ 
+    --radius: 0.75rem;
+  }
+ 
+  .dark {
+    --background: 240 10% 8%;
+    --foreground: 240 5% 96%;
+ 
+    --muted: 240 10% 15%;
+    --muted-foreground: 240 5% 65%;
+ 
+    --popover: 240 10% 10%;
+    --popover-foreground: 240 5% 96%;
+ 
+    --card: 240 8% 12%;
+    --card-foreground: 240 5% 96%;
+ 
+    --border: 240 10% 20%;
+    --input: 240 10% 20%;
+ 
+    --primary: 262 80% 65%;
+    --primary-foreground: 0 0% 100%;
+ 
+    --secondary: 217 88% 65%;
+    --secondary-foreground: 0 0% 100%;
+ 
+    --accent: 340 80% 68%;
+    --accent-foreground: 0 0% 100%;
+ 
+    --destructive: 0 80% 65%;
+    --destructive-foreground: 0 0% 100%;
+ 
+    --ring: 262 80% 65%;
+ 
+    --radius: 0.75rem;
+  }
+}
+ 
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Custom scrollbar hiding */
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari and Opera */
+}
+
+@layer utilities {
+  .hover-scale {
+    @apply transition-transform duration-200 hover:scale-105;
+  }
+  
+  .delay-300 {
+    animation-delay: 0.3s;
+  }
+  
+  .delay-1000 {
+    animation-delay: 1s;
+  }
+}
